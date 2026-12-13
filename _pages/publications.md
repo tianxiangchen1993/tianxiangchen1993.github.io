@@ -8,7 +8,7 @@ author_profile: true
 # Publications
 
 **58 peer-reviewed publications**  
-**20 first, co-first, or corresponding-author papers**
+**21 first, co-first, or corresponding-author papers**
 
 [# denotes co-first author, * denotes corresponding author]
 
@@ -16,53 +16,53 @@ author_profile: true
 
 ---
 
-## I. First, Co-first (#) & Corresponding Author (*) Papers (20/58)
+## I. First, Co-first (#) & Corresponding Author (*) Papers (21/58)
 
-1. Li, X.#, **Chen, T.#**, He, J.#, Gao, M., He, F., Marini, C., Villalobos-Portillo, E., Liu, L.\* "Structural Evolution of Pd-Zeolite Catalyst and Its Consequence in the Activation and Deactivation for Methane Combustion." **ACS Catal.**, 2026, 16(17), 17298–17313. [[DOI](https://doi.org/10.1021/acscatal.6c04462)]
+1. He, L., Zhao, M., **Chen, T.**\*, Wu, X., Wang, H., Villalobos-Portillo, E., Marini, C., Diao, P., Peng, J. "Resolving the Tensile Strain Issue in Morphology-Engineered PtCu Catalysts via Cobalt Alloying for Durable Oxygen Reduction." **Small**, 2026, Early View, e77033. [[DOI](https://doi.org/10.1002/smll.77033)]
 
-2. Shan, L.#, **Chen, T.#**, Li, S.#, Tang, B., Yang, Y., Rao, P., Li, J., Wun, C. K. T., Lee, D., Li, M., Lo, T. W. B., Yang, S. "Exceptional Electroreduction of Nitrate to Ammonia Promoted by Concerted Electron–Proton Transfer in Cu-Decorated MFI Zeolites." **ACS Appl. Mater. Interfaces**, 2025, 17(39), 54807–54815. [[DOI](https://doi.org/10.1021/acsami.5c12561)]
+2. Li, X.#, **Chen, T.#**, He, J.#, Gao, M., He, F., Marini, C., Villalobos-Portillo, E., Liu, L.\* "Structural Evolution of Pd-Zeolite Catalyst and Its Consequence in the Activation and Deactivation for Methane Combustion." **ACS Catal.**, 2026, 16(17), 17298–17313. [[DOI](https://doi.org/10.1021/acscatal.6c04462)]
 
-3. **Chen, T.#**, Li, Y.#, Ho, P.-L.#, Leung, K. C., Liu, J., Wun, C. K. T., Li, Z., Tang, C. C., Kawaguchi, S., Wu, T.-S., Soo, Y.-L., Yin, J., Edman Tsang, S. C., Lo, T. W. B.\* "Unraveling the Nuclearity Effect of Atomically Choreographed Triatom Cu3 Clusters Supported on Zeolites." **J. Am. Chem. Soc.**, 2025, 147(20), 17170–17180. [[DOI](https://doi.org/10.1021/jacs.5c02706)]
+3. Shan, L.#, **Chen, T.#**, Li, S.#, Tang, B., Yang, Y., Rao, P., Li, J., Wun, C. K. T., Lee, D., Li, M., Lo, T. W. B., Yang, S. "Exceptional Electroreduction of Nitrate to Ammonia Promoted by Concerted Electron–Proton Transfer in Cu-Decorated MFI Zeolites." **ACS Appl. Mater. Interfaces**, 2025, 17(39), 54807–54815. [[DOI](https://doi.org/10.1021/acsami.5c12561)]
 
-4. Li, Y., Wun, C. K. T., **Chen, T.**\*, Lo, T. W. B. "Investigating Size-Dependent Selectivity in Benzaldehyde Reductive Amination via Ni Nanoparticles." **Mater. Today Catal.**, 2025, 9, 100100. [[DOI](https://doi.org/10.1016/j.mtcata.2025.100100)]
+4. **Chen, T.#**, Li, Y.#, Ho, P.-L.#, Leung, K. C., Liu, J., Wun, C. K. T., Li, Z., Tang, C. C., Kawaguchi, S., Wu, T.-S., Soo, Y.-L., Yin, J., Edman Tsang, S. C., Lo, T. W. B.\* "Unraveling the Nuclearity Effect of Atomically Choreographed Triatom Cu3 Clusters Supported on Zeolites." **J. Am. Chem. Soc.**, 2025, 147(20), 17170–17180. [[DOI](https://doi.org/10.1021/jacs.5c02706)]
 
-5. Liu, H., Zhang, Y., Liu, L., **Chen, T.**\*, Zhang, X., Hu, P., Xiong, C., Zhou, J., Zhang, H., Dong, L., Lo, T. W. B., Nan, B., He, X., Ji, H. "Platinum Clusters Stabilized by Zincosilicate Zeolite for Efficient Propane Dehydrogenation." **Chinese J. Catal.**, 2025, 71, 208–219. [[DOI](https://doi.org/10.1016/S1872-2067(24)60258-5)]
+5. Li, Y., Wun, C. K. T., **Chen, T.**\*, Lo, T. W. B. "Investigating Size-Dependent Selectivity in Benzaldehyde Reductive Amination via Ni Nanoparticles." **Mater. Today Catal.**, 2025, 9, 100100. [[DOI](https://doi.org/10.1016/j.mtcata.2025.100100)]
 
-6. He, Z.#, Li, K.#, **Chen, T.#**, Feng, Y., Villalobos-Portillo, E., Marini, C., Lo, T. W. B., Yang, F., Zhang, L., Liu, L. "High-Purity Hydrogen Production from Dehydrogenation of Methylcyclohexane Catalyzed by Zeolite-Encapsulated Subnanometer Platinum-Iron Clusters." **Nat. Commun.**, 2025, 16(1), 92. [[DOI](https://doi.org/10.1038/s41467-024-55370-z)]
+6. Liu, H., Zhang, Y., Liu, L., **Chen, T.**\*, Zhang, X., Hu, P., Xiong, C., Zhou, J., Zhang, H., Dong, L., Lo, T. W. B., Nan, B., He, X., Ji, H. "Platinum Clusters Stabilized by Zincosilicate Zeolite for Efficient Propane Dehydrogenation." **Chinese J. Catal.**, 2025, 71, 208–219. [[DOI](https://doi.org/10.1016/S1872-2067(24)60258-5)]
 
-7. Fu, G., Li, Y., Hou, Z., Wang, S., Jiang, S., **Chen, T.**\*, Lo, T. W. B., Chen, X. "Diatomic Cobalt–Catalyzed Cyclization of o-Aminobenzyl Alcohol with Amidine for the Synthesis of Quinazolines." **J. Catal.**, 2025, 442, 115889. [[DOI](https://doi.org/10.1016/j.jcat.2024.115889)]
+7. He, Z.#, Li, K.#, **Chen, T.#**, Feng, Y., Villalobos-Portillo, E., Marini, C., Lo, T. W. B., Yang, F., Zhang, L., Liu, L. "High-Purity Hydrogen Production from Dehydrogenation of Methylcyclohexane Catalyzed by Zeolite-Encapsulated Subnanometer Platinum-Iron Clusters." **Nat. Commun.**, 2025, 16(1), 92. [[DOI](https://doi.org/10.1038/s41467-024-55370-z)]
 
-8. Liu, H.#, Chu, B.#, **Chen, T.#**, Zhou, J., Dong, L., Lo, T. W. B., Li, B., He, X., Ji, H. "Modulation of the Cobalt Species State on Zincosilicate to Maximize Propane Dehydrogenation to Propylene." **Chinese J. Catal.**, 2024, 66, 168–180. [[DOI](https://doi.org/10.1016/S1872-2067(24)60133-6)]
+8. Fu, G., Li, Y., Hou, Z., Wang, S., Jiang, S., **Chen, T.**\*, Lo, T. W. B., Chen, X. "Diatomic Cobalt–Catalyzed Cyclization of o-Aminobenzyl Alcohol with Amidine for the Synthesis of Quinazolines." **J. Catal.**, 2025, 442, 115889. [[DOI](https://doi.org/10.1016/j.jcat.2024.115889)]
 
-9. Zhu, C.#, Li, W.#, **Chen, T.#**, He, Z., Villalobos, E., Marini, C., Zhou, J., Woon Lo, B. T., Xiao, H., Liu, L. "Boosting the Stability of Subnanometer Pt Catalysts by the Presence of Framework Indium(III) Sites in Zeolite." **Angew. Chem. Int. Ed.**, 2024, 63(41), e202409784. [[DOI](https://doi.org/10.1002/anie.202409784)]
+9. Liu, H.#, Chu, B.#, **Chen, T.#**, Zhou, J., Dong, L., Lo, T. W. B., Li, B., He, X., Ji, H. "Modulation of the Cobalt Species State on Zincosilicate to Maximize Propane Dehydrogenation to Propylene." **Chinese J. Catal.**, 2024, 66, 168–180. [[DOI](https://doi.org/10.1016/S1872-2067(24)60133-6)]
 
-10. **Chen, T.#**, Yu, W.#, Wun, C. K. T., Wu, T. S., Sun, M., Day, S. J., Li, Z., Yuan, B., Wang, Y., Li, M., Wang, Z., Peng, Y. K., Yu, W. Y., Wong, K. Y., Huang, B., Liang, T., Lo, T. W. B.\* "Cu–Co Dual-Atom Catalysts Supported on Hierarchical USY Zeolites for an Efficient Cross-Dehydrogenative C(sp2)–N Coupling Reaction." **J. Am. Chem. Soc.**, 2023, 145(15), 8464–8473. [[DOI](https://doi.org/10.1021/jacs.3c00114)]
+10. Zhu, C.#, Li, W.#, **Chen, T.#**, He, Z., Villalobos, E., Marini, C., Zhou, J., Woon Lo, B. T., Xiao, H., Liu, L. "Boosting the Stability of Subnanometer Pt Catalysts by the Presence of Framework Indium(III) Sites in Zeolite." **Angew. Chem. Int. Ed.**, 2024, 63(41), e202409784. [[DOI](https://doi.org/10.1002/anie.202409784)]
 
-11. Li, Z.#, **Chen, T.#**, Chen, Y., Chen, X., Li, L., Kuang, S., Gao, J., Guo, Y., Lo, T. W. B., Du, J. "Improved H2O2 Photogeneration on Rb-Doped-Polymeric Carbon Nitride via Enhanced O2 Adsorption." **J. Mater. Chem. A**, 2023, 11(11), 5925–5936. [[DOI](https://doi.org/10.1039/D3TA00196B)]
+11. **Chen, T.#**, Yu, W.#, Wun, C. K. T., Wu, T. S., Sun, M., Day, S. J., Li, Z., Yuan, B., Wang, Y., Li, M., Wang, Z., Peng, Y. K., Yu, W. Y., Wong, K. Y., Huang, B., Liang, T., Lo, T. W. B.\* "Cu–Co Dual-Atom Catalysts Supported on Hierarchical USY Zeolites for an Efficient Cross-Dehydrogenative C(sp2)–N Coupling Reaction." **J. Am. Chem. Soc.**, 2023, 145(15), 8464–8473. [[DOI](https://doi.org/10.1021/jacs.3c00114)]
 
-12. Xue, Q.#, Wun, C. K. T.#, **Chen, T.#**, Kawaguchi, S., Day, S., Tang, C., Wu, T.-S., Soo, Y.-L., Lin, C., Peng, Y.-K., Yin, J., Lo, T. W. B. "Controlled Synthesis of Cu,Fe Dual-Atom Catalysts Restrained on Metal–Organic Frameworks for Efficient O2 Activation." **J. Mater. Chem. A**, 2023, 11(26), 14204–14212. [[DOI](https://doi.org/10.1039/D3TA01675G)]
+12. Li, Z.#, **Chen, T.#**, Chen, Y., Chen, X., Li, L., Kuang, S., Gao, J., Guo, Y., Lo, T. W. B., Du, J. "Improved H2O2 Photogeneration on Rb-Doped-Polymeric Carbon Nitride via Enhanced O2 Adsorption." **J. Mater. Chem. A**, 2023, 11(11), 5925–5936. [[DOI](https://doi.org/10.1039/D3TA00196B)]
 
-13. **Chen, T.#**, Wang, Y.#, Xue, Q., Wun, C. K. T., So, P. K., Yung, K. F., Wu, T.-S., Soo, Y.-L., Taniya, K., Day, S., Tang, C. C., Li, Z., Huang, B., Tsang, S. C. E., Wong, K. Y., Lo, T. W. B.\* "Atomically Precise Bimetallic Metal Ensembles with Tailorable Synergistic Effects." **Cell Reports Phys. Sci.**, 2022, 3(4), 100850. [[DOI](https://doi.org/10.1016/j.xcrp.2022.100850)]
+13. Xue, Q.#, Wun, C. K. T.#, **Chen, T.#**, Kawaguchi, S., Day, S., Tang, C., Wu, T.-S., Soo, Y.-L., Lin, C., Peng, Y.-K., Yin, J., Lo, T. W. B. "Controlled Synthesis of Cu,Fe Dual-Atom Catalysts Restrained on Metal–Organic Frameworks for Efficient O2 Activation." **J. Mater. Chem. A**, 2023, 11(26), 14204–14212. [[DOI](https://doi.org/10.1039/D3TA01675G)]
 
-14. Wun, C. K. T.#, Mok, H. K.#, **Chen, T.#**, Wu, T. S., Taniya, K., Nakagawa, K., Day, S., Tang, C. C., Huang, Z., Su, H., Yu, W. Y., Lee, T. K. W., Lo, T. W. B. "Atomically Dispersed 3d Metal Bimetallic Dual-Atom Catalysts and Classification of the Structural Descriptors." **Chem Catal.**, 2022, 2(9), 2346–2363. [[DOI](https://doi.org/10.1016/j.checat.2022.07.027)]
+14. **Chen, T.#**, Wang, Y.#, Xue, Q., Wun, C. K. T., So, P. K., Yung, K. F., Wu, T.-S., Soo, Y.-L., Taniya, K., Day, S., Tang, C. C., Li, Z., Huang, B., Tsang, S. C. E., Wong, K. Y., Lo, T. W. B.\* "Atomically Precise Bimetallic Metal Ensembles with Tailorable Synergistic Effects." **Cell Reports Phys. Sci.**, 2022, 3(4), 100850. [[DOI](https://doi.org/10.1016/j.xcrp.2022.100850)]
 
-15. Lu, Y.#, **Chen, T.#**, Xiao, X., Huang, N., Dou, Y., Wei, W., Zhang, Z., Lo, T. W. B., Liang, T. "Copper Dual-Atom Catalyst Mediated C3–H Amination of Indoles at Room Temperature." **Catal. Sci. Technol.**, 2022, 12(17), 5390–5396. [[DOI](https://doi.org/10.1039/D2CY01126C)]
+15. Wun, C. K. T.#, Mok, H. K.#, **Chen, T.#**, Wu, T. S., Taniya, K., Nakagawa, K., Day, S., Tang, C. C., Huang, Z., Su, H., Yu, W. Y., Lee, T. K. W., Lo, T. W. B. "Atomically Dispersed 3d Metal Bimetallic Dual-Atom Catalysts and Classification of the Structural Descriptors." **Chem Catal.**, 2022, 2(9), 2346–2363. [[DOI](https://doi.org/10.1016/j.checat.2022.07.027)]
 
-16. **Chen, T.**, Ye, L., Lo, T. W. B.\* "Designing the Electronic and Geometric Structures of Single-Atom and Nanocluster Catalysts." **J. Mater. Chem. A**, 2021, 9(35), 18773–18784. [[DOI](https://doi.org/10.1039/D1TA02723A)]
+16. Lu, Y.#, **Chen, T.#**, Xiao, X., Huang, N., Dou, Y., Wei, W., Zhang, Z., Lo, T. W. B., Liang, T. "Copper Dual-Atom Catalyst Mediated C3–H Amination of Indoles at Room Temperature." **Catal. Sci. Technol.**, 2022, 12(17), 5390–5396. [[DOI](https://doi.org/10.1039/D2CY01126C)]
 
-17. **Chen, T.**, Huang, B., Day, S., Tang, C. C., Tsang, S. C. E., Wong, K. Y., Lo, T. W. B.\* "Differential Adsorption of L- and D-Lysine on Achiral MFI Zeolites as Determined by Synchrotron X-Ray Powder Diffraction and Thermogravimetric Analysis." **Angew. Chem. Int. Ed.**, 2020, 59(3), 1093–1097. [[DOI](https://doi.org/10.1002/anie.201909352)]
+17. **Chen, T.**, Ye, L., Lo, T. W. B.\* "Designing the Electronic and Geometric Structures of Single-Atom and Nanocluster Catalysts." **J. Mater. Chem. A**, 2021, 9(35), 18773–18784. [[DOI](https://doi.org/10.1039/D1TA02723A)]
 
-18. **Chen, T.**, Wun, C. K. T., Day, S. J., Tang, C. C., Lo, T. W. B.\* "Enantiospecificity in Achiral Zeolites for Asymmetric Catalysis." **Phys. Chem. Chem. Phys.**, 2020, 22(34), 18757–18764. [[DOI](https://doi.org/10.1039/D0CP00262C)]
+18. **Chen, T.**, Huang, B., Day, S., Tang, C. C., Tsang, S. C. E., Wong, K. Y., Lo, T. W. B.\* "Differential Adsorption of L- and D-Lysine on Achiral MFI Zeolites as Determined by Synchrotron X-Ray Powder Diffraction and Thermogravimetric Analysis." **Angew. Chem. Int. Ed.**, 2020, 59(3), 1093–1097. [[DOI](https://doi.org/10.1002/anie.201909352)]
 
-19. **Chen, T.**, Xue, Q., Leung, K., Lo, B. T. W.\* "Recent Advances of Precise Cu Nanoclusters in Microporous Materials." **Chem. Asian J.**, 2020, 15(12), 1819–1828. [[DOI](https://doi.org/10.1002/asia.202000331)]
+19. **Chen, T.**, Wun, C. K. T., Day, S. J., Tang, C. C., Lo, T. W. B.\* "Enantiospecificity in Achiral Zeolites for Asymmetric Catalysis." **Phys. Chem. Chem. Phys.**, 2020, 22(34), 18757–18764. [[DOI](https://doi.org/10.1039/D0CP00262C)]
 
-20. **Chen, T.**, Chen, C., Liu, Q., Zhang, Z., Fang, X.\* "A One-Step Process for Preparing a Phenyl-Modified g-C3N4 Green Phosphor with a High Quantum Yield." **RSC Adv.**, 2017, 7(81), 51702–51710. [[DOI](https://doi.org/10.1039/C7RA09873A)]
+20. **Chen, T.**, Xue, Q., Leung, K., Lo, B. T. W.\* "Recent Advances of Precise Cu Nanoclusters in Microporous Materials." **Chem. Asian J.**, 2020, 15(12), 1819–1828. [[DOI](https://doi.org/10.1002/asia.202000331)]
+
+21. **Chen, T.**, Chen, C., Liu, Q., Zhang, Z., Fang, X.\* "A One-Step Process for Preparing a Phenyl-Modified g-C3N4 Green Phosphor with a High Quantum Yield." **RSC Adv.**, 2017, 7(81), 51702–51710. [[DOI](https://doi.org/10.1039/C7RA09873A)]
 
 ---
 
-## II. Collaborative Publications (38/58)
-
-21. He, L., Zhao, M., **Chen, T.**, Wu, X., Wang, H., Villalobos-Portillo, E., Marini, C., Diao, P., Peng, J. "Resolving the Tensile Strain Issue in Morphology-Engineered PtCu Catalysts via Cobalt Alloying for Durable Oxygen Reduction." **Small**, 2026, Early View, e77033. [[DOI](https://doi.org/10.1002/smll.77033)]
+## II. Collaborative Publications (37/58)
 
 22. Zhu, X., Villalobos-Portillo, E. E., Marini, C., **Chen, T.**, Sun, Q., Liang, F., Chu, B., Dong, L., Liu, H. "Enhanced Stabilization of Pt Clusters by Framework Fe in Fe-Based Zeolites for Propane Dehydrogenation." **Chem. Eng. J.**, 2026, 184898. [[DOI](https://doi.org/10.1016/j.cej.2026.184898)]
 
